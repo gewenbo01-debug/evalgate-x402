@@ -1,6 +1,8 @@
 # EvalGate x402 — Deterministic AI Output, Slopsquatting & Model-Migration Gate
 
 [![Glama MCP](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/evalgate-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/evalgate-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-evalgate-x402-1d21d842/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-evalgate-x402-1d21d842)
+
 
 Catch broken JSON, schema mutations, slopsquatted npm/pip packages, fake CVEs, prompt leaks, and cross-model migration regressions in `< 5ms` with zero API keys and zero payload retention.
 
